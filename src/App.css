@@ -1,38 +1,66 @@
-.App {
+/* 🌍 --- STYLE MODERNE POUR LES CARTES FIFA --- */
+
+.player-card {
+  width: 18rem;
+  margin: 1.5rem;
+  border-radius: 20px;
+  overflow: hidden;
+  background: linear-gradient(145deg, #ffffff, #e8e8e8);
+  box-shadow: 0 10px 20px #edeaeafd;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.player-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 35px rgba(253, 242, 242, 0.25);
+}
+
+/* 🖼️ Image du joueur */
+.player-image-container {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f8f8;
+}
+
+.player-image {
+  width: 10%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.player-card:hover .pla50yer-image {
+  transform: scale(1.08);
+}
+
+/* 🧾 Texte du joueur */
+.player-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1e1e2f;
+}
+
+.player-info {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 🌈 Fond général */
+body {
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  min-height: 100vh;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+h1 {
+  color: #fff;
+  font-weight: 700;
+  text-shadow: 2px 2px 5px rgba(245, 245, 245, 0.968);
 }
